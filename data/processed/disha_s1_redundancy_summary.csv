@@ -1,0 +1,2 @@
+monthly_rows,weekly_rows,weekly_monthly_rows,paired_rows,paired_vv_rows,monthly_unique_plots,weekly_unique_plots,pearson_r,spearman_r,mean_abs_difference_db,median_abs_difference_db
+6560,23920,6640,6560,6560,80,80,0.9547119781042878,0.9480029708879335,0.31650860095388716,0.22309471090424537

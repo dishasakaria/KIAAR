@@ -1,0 +1,7 @@
+experiment,n_features,features,n_rows,MAE,RMSE,R2
+baseline_existing,3,"ndvi_mean, ndwi_mean, cwsi_v3",2294,15.633145926642708,19.698778538413027,0.25070868172752103
+baseline_plus_LAI,4,"ndvi_mean, ndwi_mean, cwsi_v3, lai_mean",2294,15.571939502414635,19.660470260126914,0.25362014650107323
+baseline_plus_NDRE_B5,4,"ndvi_mean, ndwi_mean, cwsi_v3, ndre_b5_mean",2294,15.6633992907236,19.731177678524585,0.24824189340405967
+baseline_plus_NDRE_B6,4,"ndvi_mean, ndwi_mean, cwsi_v3, ndre_b6_mean",2294,15.653196201732067,19.674871727595047,0.2525262863957396
+baseline_plus_NDRE_B7,4,"ndvi_mean, ndwi_mean, cwsi_v3, ndre_b7_mean",2294,15.621945820929765,19.673202807432936,0.25265308986974366
+baseline_plus_all_new_spectral,7,"ndvi_mean, ndwi_mean, cwsi_v3, lai_mean, ndre_b5_mean, ndre_b6_mean, ndre_b7_mean",2294,15.605515091720306,19.69529753661396,0.250973475198329

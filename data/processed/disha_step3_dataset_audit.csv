@@ -1,0 +1,8 @@
+dataset,rows,columns,unique_plots
+openlandmap_soil,80,7,80
+sentinel1_monthly,6560,5,80
+sentinel1_weekly,23920,12,80
+sentinel2_lai,6720,5,80
+sentinel2_old,6720,7,80
+sentinel2_rededge,6243,13,80
+soilgrids,80,9,80

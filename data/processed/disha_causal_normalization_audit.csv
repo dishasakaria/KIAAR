@@ -1,0 +1,4 @@
+feature,archive_non_null,causal_non_null,archive_coverage,causal_coverage
+thermal_stress_percentile,2294,1990,1.0,0.8674803836094158
+cwsi_relative,2294,1261,1.0,0.5496948561464691
+sar_vv_robust_z,2294,2063,1.0,0.8993025283347864

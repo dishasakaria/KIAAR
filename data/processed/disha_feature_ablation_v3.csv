@@ -1,0 +1,7 @@
+experiment,n_features,n_rows,n_plots,MAE,RMSE,R2,features
+baseline_RS_plus_SAR,6,2294,77,15.497230095713247,19.57030568609916,0.2604503703724468,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z"
+baseline_plus_LAI,7,2294,77,15.38566117133876,19.48819380449081,0.26664326462722776,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z, lai_mean"
+baseline_plus_NDRE_B5,7,2294,77,15.53049526589617,19.624215878766613,0.25637029339671036,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z, ndre_b5_mean"
+baseline_plus_NDRE_B6,7,2294,77,15.473430576621016,19.492366000663132,0.2663292246788387,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z, ndre_b6_mean"
+baseline_plus_NDRE_B7,7,2294,77,15.461319436906866,19.505293240568243,0.26535576839277353,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z, ndre_b7_mean"
+baseline_plus_LAI_NDRE_B6,8,2294,77,15.342641327933924,19.383937476341952,0.27446877881638065,"ndvi_mean, ndwi_mean, cwsi_v3, sar_vv_recent, sar_vv_change_7d, sar_vv_robust_z, lai_mean, ndre_b6_mean"

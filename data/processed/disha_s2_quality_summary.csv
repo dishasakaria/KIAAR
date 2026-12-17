@@ -1,0 +1,2 @@
+old_rows,new_rows,paired_rows,old_unique_plots,new_unique_plots,old_valid_rows,new_valid_rows,ndvi_correlation,ndwi_correlation,ndvi_mean_abs_difference,ndwi_mean_abs_difference,ndvi_median_abs_difference,ndwi_median_abs_difference
+6720,6243,6243,80,80,6562,6243,0.7591519063246205,0.5967090336211109,0.09179009583409123,0.09114996343203828,0.050174836416041854,0.044140798769358475
